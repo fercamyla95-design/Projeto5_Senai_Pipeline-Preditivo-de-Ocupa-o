@@ -228,7 +228,7 @@ Execute as células do notebook em ordem. O carregamento da base de dados é rea
 
 Neste vídeo, apresento o desenvolvimento do Projeto 5 — Pipeline Preditivo de Ocupação, demonstrando as etapas realizadas, os modelos de Machine Learning utilizados, os resultados obtidos e as principais conclusões.
 
-**Assista à apresentação:** 
+**Assista à apresentação:** 'Projeto_05.mp4' - https://drive.google.com/file/d/1KtDH0FTJmGSkkTWoxbAFzYWv42EAgeCj/view?usp=drive_link 
 
 ## 🎓 Desenvolvimento
 
